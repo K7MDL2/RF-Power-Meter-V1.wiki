@@ -49,23 +49,6 @@ Sample on 1296 with a not so good antenna match.  Over 3.0 and SWR will turn to 
  <insert pictures here> 
  
 
-Arduino side notes:
-1.	On startup if the EEPROM is not marked as having valid cal and state data written to it, default cal data and current state data will be written to EEPROM
-2.	Factory Reset EEPROM
-    a.	Must be on SWR or Watts screen for buttons to be read for this procedure
-    b.	Press A button for 5 sec
-    c.	Press C button for 5 sec in sequence
-    d.	Press any other button now to abandon
-    e.	The EEPROM is marked for erase (byte 0 no longer ‘G’ for Good)
-    f.	Immediately power cycle the CPU.  On startup the EEPROM will be rewritten with default cal and current data
-    g.	Pressing any buttons that save state or cal before the power cycle mark the EEPROM good again and not reset the EEPROM data since changes save sate and remark the EEPROM byte 0
-3.	Press C button for over 10 seconds will toggle the serial port data output.  
-    a.	It is on by default.  Switch is stored in Byte 4 of EEPROM so survives power cycles.
-    b.	Set to 115200 baud over the USB.  Saves CPU and battery.
-    c.	Must be on SWR or Watts screen for button to be read for this
-    d.	Serial port is still active for commands and status and debug, just does not send out power dat
-
-
 Future stuff I have in mind later as I see no urgent need for this right now.
 1.	Wi-Fi version of serial data logging and control
 2.	Remote cal data editing (send any value to one of the 20 cal values stored (2 per band)
@@ -79,38 +62,4 @@ Future stuff I have in mind later as I see no urgent need for this right now.
 8. Multiple meter support – This is a PC app side problem only. Just need to change the meter ID in the Arduino code for each unit to be unique. The Python side filters on the meter ID number. To support multiple meters on the Python side, the graphics need to be extended or just run several instances of the current version on their unique com ports with uniquew meter_id set.  This likely works now, I have not tested it yet.
 
 
-Button function summary
-Button A (left)
-1.	Short press – 
-    a.	selects scale screen if not already on it
-    b.	If scale screen is displayed, increments analog meter scale.  Digital outputs have no scale.
-    c.	In Cal Screen, navigates down and left
-    d.	In Cal edit mode, decrements value
-2.	5 sec press – Used as 1 of 2 button sequence to reset EEPROM to default.
-Button B (middle)
-1.	Short press – Changes Bands.  There are 10 bands for better frequency calibrations  
-2.	1 sec press
-    a.	Enter and exits Cal mode
-    b.	Selects a value to edit
-    c.	Commits a value being edited
-Button C (right)
-1.	Short Press – 
-    a.	Selects SWR analog meter display (No effect on digital fields)
-2.	5 sec press – Used as 2nd button of 2 button sequence to reset EEPROM to defaults
-a   .	Pressing any other button before power cycling the CPU will cancel EEPROM overwrite
-    b.	EEPROM reset cannot be performed while in the Cal screen
-3.	10 sec press – Toggles the power meter serial data output.
-    a.	Does not affect normal serial status messages or ability to accept remote commands
-    b.	115200 baud if you want to hook up an ASCII terminal program to see the output.  Can easily change in the code.
-
-Python monitor and control program
-1.	Start from command line with or without a COMX port as argument
-    a. easiest with a shortcut adding the COMX port name on the command line.  Set the window to open minimized.  
-    b. Can see program message text scrolling in the text (terminal) window
-4.  This version uses a threaded system to run the serial and network in independent threads. 
-    a. The On/Off GUI button turns the serial port handler and the network port handler on and off together.  They could be separated out if desired.
-3.	Buttons send control commands to change bands, change speed of output data slightly
-4.	Turn on or off he PC side serial port
-5.	Customizable Title Bar by editing text in script
-6.	Uses pySerial and Sys packages
 
