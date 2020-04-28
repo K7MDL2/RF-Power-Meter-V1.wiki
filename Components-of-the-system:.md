@@ -16,7 +16,10 @@ Optional companion Remote Power Meter application written in Python and tested o
 * Monitors WSJT-X (2.1.X tested) UDP broadcasts for the current radio frequency and automatically changes the meter calibration set via serial command.  Otherwise use one of the 10 buttons.
 * Can be configured to work with JTAlert by changing the UDP for JTAlert re-broadcasts.
  
-The CPU reads a pair of log power detectors connected to a dual directional coupler commonly found in the surplus market.  This could be for any frequency up to your chosen RF Log Power detector’s limits. With the AD8318 I am using today, that is 6Ghz to maybe even 10GHz. The Graphics display has a analog meter face for power in Watts with selectable scales and a digital data bar below the meter face with digital values for Forward, Reflected and the SWR.  The power levels are also displayed in dBm.
+The CPU reads a pair of log power detectors connected to a dual directional coupler commonly found in the surplus market.  This could be for any frequency up to your chosen RF Log Power detector’s limits. 
+With the AD8318 I am using today, that is 6Ghz to maybe even 10GHz. 
+The Graphics display has a analog meter face for power in Watts with selectable scales and a digital data bar below the meter face with digital values for Forward, Reflected and the SWR.  
+The power levels are also displayed in dBm.
  
 RF Power Meter hardware:
 The RF Power Meter is an Arduino CPU module with built in small TFT graphics screen with 3 buttons, and features Wi-Fi, Bluetooth, SD card, and a USB C port.   
