@@ -5,22 +5,6 @@ Version 1.0 RF Power Meter code running on a M5Stack (http://M5Stack.com) Arduin
 
 Optionally leverages WSJT-X status message UDP broadcasts to read the radio dial frequency and automatically command the meter to load the appropriate calibration values (10 bands supported). Using the awesome Python library to decode WSJT-X packets and is found at  https://github.com/bmo/py-wsjtx.
 
-Components of the system:
-1. Arduino with graphics display and buttons
-2. A pair of Log Power detectors, one for forward power, one for reflected power.  These are < $10 online.  AD8318 module is good to over 6GHz.  SWR is calculated and displayed on the meter face and digitally.  House them in a suitable small metal box.
-3. RF dual directional coupler. Usually found surplus/used, pick one suitable for your power and frequency. Add additional SMA attenuators to handle higher power levels. Goal is to get full power at the detector input to be close to 0dBm (1mW), or the max input of your choice of detector.
-4. Optional companion Remote Power Meter application written in Python and tested on Windows 10. 
-    a. The Arduino send out serial port data over USB. Has GUI with buttons to select one of 10 bands holding calibration values and display the power in watts and dBm and the SWR. 
-    b. Since it is simple Python it should also run in Linux and other supported OS versions. 
-    c. The app is a small GUI window for your PC desktop that displays the USB serial data from the power meter. 
-    d. Monitors WSJT-X (2.1.X tested) UDP broadcasts for the current radio frequency and automatically changes the meter calibration set via serial command.  Otherwise use one of the 10 buttons.
-    e. Can be configured to work with JTAlert by changing the UDP for JTAlert re-broadcasts.
- 
-The CPU reads a pair of log power detectors connected to a dual directional coupler commonly found in the surplus market.  This could be for any frequency up to your chosen RF Log Power detector’s limits. With the AD8318 I am using today, that is 6Ghz to maybe even 10GHz. The Graphics display has a analog meter face for power i Watts with selectable scales and a digial data bar below the meter face with digital values for Forward, Refelected and the SWR.  The power levels are also displayed in dBm.
- 
-RF Power Meter hardware:
-The RF Power Meter is a Arduino CPU module with built in small TFT graphics screen with 3 buttons, and features Wi-Fi, Bluetooth, SD card, and a USB C port.   
-
 See picture files in the files section
 
 I plan to enable wireless data connection in a future version.  With the recent changes to support remote commands the requirement for a graphics screen is mostly removed so I am looking at enabling a headless mode to enable running this on simple inexpensive Arduino boards to enable lower cost, simpler packaging and remote placement of the detector and CPU.  Enabling wireless will be that more compelling for remote placements.  
