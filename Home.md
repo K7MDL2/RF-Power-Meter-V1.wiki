@@ -9,6 +9,11 @@ Here is the assembled system minus the dual directional coupler:
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%20RF%20Power%20Detector.jpg)
 
+
+Here is a screen snapshot of the companion Remote RF Power Meter application
+
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/image.png)
+
 I plan to enable wireless data connection in a future version.  With the recent changes to support remote commands the requirement for a graphics screen is mostly removed so I am looking at enabling a headless mode to enable running this on simple inexpensive Arduino boards to enable lower cost, simpler packaging and remote placement of the detector and CPU.  Enabling wireless will be that more compelling for remote placements.  
 
 I think it would be interesting to place 2 identically calibrated units at each end of your coax and watch for the changes over time and measure the actual cable loss.  The meter features 10 “Bands” or sets of calibration values.  Each set contains Band Name, Forward and Reflected Port Coupling Factor.  The coupling factor is a value in dB representing the coupler port’s coupling factor at a given frequency plus any added attenuators and finally accounts for minor cabling and detector related variances (fudge factor).
