@@ -5,7 +5,9 @@ Version 1.0 RF Power Meter code running on a M5Stack (http://M5Stack.com) Arduin
 
 Optionally leverages WSJT-X status message UDP broadcasts to read the radio dial frequency and automatically command the meter to load the appropriate calibration values (10 bands supported). Using the awesome Python library to decode WSJT-X packets and is found at  https://github.com/bmo/py-wsjtx.
 
-You can find additional info on this project at my web site at https://k7mdl2.wixsite.com/k7mdl/arduino-rf-remote-wattmeter
+This GitHub Project Wiki has several pages covering build, setup, and operation of the RF Wattmeter and the app. You should see the pages listed on the right.
+
+A web page with additional info on this project can be found at https://k7mdl2.wixsite.com/k7mdl/arduino-rf-remote-wattmeter
 
 Here is the assembled system minus the dual directional coupler:
 
