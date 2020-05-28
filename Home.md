@@ -1,7 +1,7 @@
 # RF-Power-Meter-V1
 Arduino based RF wattmeter with optional Python based remote monitoring and control desktop app
 
-Version 1.0 RF Power Meter code running on a M5Stack (http://M5Stack.com) Arduino CPU module. Build your own RF milli-wattmeter for HF though microwave frequencies with low cost off the shelf modules and some glue wiring and a box.   As if V1.02 it runs headless on a Arduino Nano.  Also it has been ported to Cypress Semiconductors PSoC5LP CY8CL-059 dev module (~$10each) with instrumentation quality AD converters for lower noise and higher accuracy in close the same form factor as the Nano.
+Version 1.0 RF Power Meter code running on a M5Stack (http://M5Stack.com) Arduino CPU module. Build your own RF milli-wattmeter for HF though microwave frequencies with low cost off the shelf modules and some glue wiring and a box.   As if V1.02 it runs headless on a Arduino Nano.  Also it has been ported to Cypress Semiconductors PSoC5LP CY8CKIT-059 dev module (~$10 each) with instrumentation quality AD converters for lower noise and higher accuracy in close the same form factor as the Nano.
 
 Optionally leverages WSJT-X status message UDP broadcasts to read the radio dial frequency and automatically command the meter to load the appropriate calibration values (10 bands supported). Using the awesome Python library to decode WSJT-X packets and is found at  https://github.com/bmo/py-wsjtx.
 
