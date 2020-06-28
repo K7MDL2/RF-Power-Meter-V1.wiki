@@ -1,7 +1,7 @@
 # RF-Power-Meter-V1
-Arduino based RF wattmeter with optional Python based remote monitoring and control desktop app
+Arduino or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.
 
-Version 1.0 RF Power Meter code running on a M5Stack (http://M5Stack.com) Arduino CPU module. Build your own RF milli-wattmeter for HF though microwave frequencies with low cost off the shelf modules and some glue wiring and a box.   As if V1.02 it runs headless on a Arduino Nano.  Also it has been ported to Cypress Semiconductors PSoC5LP CY8CKIT-059 dev module (~$10 each) with instrumentation quality AD converters for lower noise and higher accuracy in close the same form factor as the Nano.
+Version 1.0 RF Power Meter code runs on a M5Stack (http://M5Stack.com) Arduino CPU module. Build your own RF milli-wattmeter for HF though microwave frequencies with low cost off the shelf modules and some glue wiring and a box.   As of V1.02 it runs headless on a Arduino Nano.  Also it has been ported to Cypress Semiconductors PSoC5LP CY8CKIT-059 dev module (~$10 each) with instrumentation quality AD converter for lower noise and higher accuracy in close the same form factor as the Nano.  An external I2C connected ADS1100 or ADS1115 module can be used with any platform, for the Arduinos it will improve performance compared the lower resolution and usually noisy Arduino internal AD converters.
 
 Optionally leverages WSJT-X status message UDP broadcasts to read the radio dial frequency and automatically command the meter to load the appropriate calibration values (10 bands supported). Using the awesome Python library to decode WSJT-X packets and is found at  https://github.com/bmo/py-wsjtx.
 
@@ -9,7 +9,7 @@ This GitHub Project Wiki has several pages covering build, setup, and operation 
 
 A web page with additional info on this project can be found at https://k7mdl2.wixsite.com/k7mdl/arduino-rf-remote-wattmeter
 
-Here is the assembled system minus the dual directional coupler:
+Here is the assembled M5Stack system minus the dual directional coupler:
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%20RF%20Power%20Detector.jpg)
 
@@ -17,6 +17,11 @@ Here is the assembled system minus the dual directional coupler:
 Here is a screen snapshot of the companion Remote RF Power Meter application
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/image.png)
+
+Here is a 3.5" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.
+
+
+
 
 I plan to enable wireless data connection in a future version.  With the recent changes to support remote commands the requirement for a graphics screen is mostly removed so I am looking at enabling a headless mode to enable running this on simple inexpensive Arduino boards to enable lower cost, simpler packaging and remote placement of the detector and CPU.  Enabling wireless will be that more compelling for remote placements.  
 
