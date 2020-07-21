@@ -5,11 +5,12 @@ Release V2 issued July 2020.
 Build your own RF milli-wattmeter for HF though microwave frequencies with low cost off the shelf modules and some glue wiring and a box.
 
 Version 1.0 RF Power Meter code runs on a M5Stack (http://M5Stack.com) Arduino CPU module. 
-V1.02 added support for running headless on the Arduino Nano, added external ADS1100 16bit ADC for M5stac. Also ported to Cypress Semiconductors PSoC5LP CY8CKIT-059 dev module (~$10 each) with instrumentation quality AD converter for lower noise and higher accuracy in close the same form factor as the Nano.  An external I2C connected ADS1100 or ADS1115 module can be used with any platform, for the Arduinos it will improve performance compared the lower resolution and usually noisy Arduino internal AD converters.   Added a Python Desktop app fopr remote config and monitoring.  Added OLED and Nextion screens support to the PSoC5 version.
+
+V1.02 added support for running headless on the Arduino Nano, added external ADS1100 16bit ADC for M5stack. Ported to Cypress Semiconductors PSoC5LP CY8CKIT-059 dev module (~$10 each) with a high quality internal 20bit AD converter for lower noise and higher accuracy in similar form factor as the Nano. An external I2C connected ADS1100 or ADS1115 module can be used with any platform, for the Arduinos it will improve performance compared the lower resolution and usually noisy Arduino internal AD converters. Added a Python Desktop app for remote config and monitoring.  Added OLED and Nextion screens support to the PSoC5 version.
 
 Optionally leverages WSJT-X status message UDP broadcasts to read the radio dial frequency and automatically command the meter to load the appropriate calibration values (10 bands supported). Using the awesome Python library to decode WSJT-X packets and is found at  https://github.com/bmo/py-wsjtx.
 
-This GitHub Project Wiki has several pages covering build, setup, and operation of the RF Wattmeter and the app. You should see the pages listed on the right.
+This GitHub Project Wiki has several pages covering build, setup, and operation of the RF Wattmeter and the app. You should see the pages listed on the right.  The newest features are on the PSoC5 platform followed by the Arduinos as time permits.
 
 A web page with additional info on this project can be found at https://k7mdl2.wixsite.com/k7mdl/arduino-rf-remote-wattmeter
 
