@@ -23,8 +23,9 @@ Here is a screen snapshot of the companion Remote RF Power Meter application
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/image.png)
 
-Here is a 3.5" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.
-Placeholder - see K7MDL project website
+Here is a 2.4" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.
+![2.4: Nextion with PSoC CPU, ADL5519 Detector, USB hub, 5V power](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4%20inch%20PSoC%20LCD%20Main%20Page.jpg)
+![2.4" Nextion screen PSoC version in box.](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4inch%20PSoC%20RF%20Meter.jpg)
 
 I plan to enable wireless data connection in a future version. Remote commands and monitoring remove the requirement for a local display screen enabling this to run on simple inexpensive Arduino boards for lower cost, simpler packaging and remote placement of the detector and CPU. Enabling wireless will be that more compelling for remote placements.  
 
