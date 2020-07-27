@@ -1,3 +1,5 @@
+Pictures and descriptions are also at https://k7mdl2.wixsite.com/k7mdl/rf-wattmeter-on-psoc5lp and https://k7mdl2.wixsite.com/k7mdl/arduino-rf-remote-wattmeter
+
 Key Changes:
 
 Place the desktop window in the upper right corner of screen on app open. Plan to create a config file to remember placement position later.
