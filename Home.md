@@ -24,7 +24,7 @@ Here is a screen snapshot of the companion Remote RF Power Meter application
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/image.png)
 
-Here is a 2.4" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.
+Here is a 2.4" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.  This shows the main page but there are about 7 total pages, one is a graph of power and SWR, others are for configuration and calibration, and manual band selection.
 ![2.4: Nextion with PSoC CPU, ADL5519 Detector, USB hub, 5V power](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4%20inch%20PSoC%20LCD%20Main%20Page.jpg)
 ![2.4" Nextion screen PSoC version in box.](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4inch%20PSoC%20RF%20Meter.jpg)
 
