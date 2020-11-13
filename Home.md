@@ -34,6 +34,9 @@ It has voltage dividers to measure the 14 and 28V inside, measured the ADL5519 d
 
 In November 2020 I added minor code to a 915Mhz LoRa radio link inserted between the Nextion screen and CPU.  Remote commands and monitoring remove the requirement for a local display screen enabling this to run on simple inexpensive Arduino boards for lower cost, simpler packaging and remote placement of the detector and CPU. Enabling wireless will be that more compelling for remote placements.  
 
+Here is a 3.5" Screen updated to match the 2.4" showing OTRSP Band Decoder messages (From N1MM+ or other logging program).
+![3.5" Nextion Display with OTRSP Band Decoder Status](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/3.5in%20RF%20Wattmeter%20with%20Band%20Decoder.jpg)
+
 The meter features 11 “Bands” or sets of calibration values.  Each set contains Band Name, Forward and Reflected Port Coupling Factor, slope and intercept numbers.  The coupling factor is a value in dB representing the coupler port’s coupling factor plus any added attenuators and minor cabling and detector related variances at a given frequency.
 
 Direct Band changes (11 bands) are possible using serial port 1 byte commands in addition to emulating the hardware buttons to change Band, Scale, SWR. Saves a lot of time cycling through 11 bands.  Since this is VHF and microwave focused in my default config provided the first band is HF and is mostly a place to park the meter when the coupler is not connected.  Most HF radios have SWR meters so I have focuses on VHF+ bands where off the shelf SWR meters are hard to find/afford/use at high power and UHF+ frequencies.
