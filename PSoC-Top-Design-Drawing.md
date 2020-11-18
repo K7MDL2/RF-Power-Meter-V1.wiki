@@ -7,7 +7,7 @@ A great benefit of this capability is little to no external components are neede
 It does have a voltage limit so appropriate protection and RF filtering is recommended on external IO connection as for any CPU.  SIO designated pins have the extra feature of assignable voltage input and output voltage levels and thresholds. This is used in this project to output 3.3V to the USB hub board UART converter even though the CPU is at 5V. The CPU and the Nextion displays can be operated at 3.3 V also.  The Nextion IO is actually 3.3V and tolerates 5V input levels and uses 5V power.
 
 This link shows the hardware design on board the PSoC chip for this project.
-[PSoC Top Design Schematic Drawing](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/RF%20Wattmeter%20PSoC5%20TopDesign%20Schematic%20Drawing%20V2.2%20July%2027%202020.JPG)
+[PSoC Top Design Schematic Drawings](https://github.com/K7MDL2/RF-Power-Meter-V1/tree/master/RF_Meter_PSoC5LP)
 
 Some notes about the design.  There are 2 UARTs connected via digital mux/demux components handling serial comms for the Nextion Display (if used) and N1MM using the OTRSP protocol for antenna/transverter selection control.  Using the Desktop App Config page buttons, the host CPU is sent a command to switch the Nextion Tx and RX lines from the CPU to the USB UART converter.  At the same time it will disconnect UART2 (N1MM interface) from the UART Converter.  When in normal operating mode is active the muxes connect the CPU to the Nextion and the USB UART converter to UART2.  IN this way there is no external wiring or switched involved allowing for complete remote programmatic control.
 
