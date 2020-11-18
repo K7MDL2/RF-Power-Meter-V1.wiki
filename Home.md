@@ -1,6 +1,6 @@
 # RF-Power-Meter (aka RF Wattmeter)
 Arduino or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.
-Release V2 issued July 2020.
+Release V2.3 issued Nov 2020.
 
 Build your own RF milli-wattmeter for HF though microwave frequencies with low cost off the shelf modules and some glue wiring and a box.
 See Wiki page for System Components listing with source links and approximate costs.
@@ -22,7 +22,7 @@ Here is the assembled M5Stack system minus the dual directional coupler:
 
 Here is a screen snapshot of the companion Remote RF Power Meter application
 
-![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/image.png)
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Desktop%20App%20Snapshot.JPG)
 
 Here is a 2.4" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.  This shows the main page but there are about 7 total pages, one is a graph of power and SWR, others are for configuration and calibration, and manual band selection.
 ![2.4: Nextion with PSoC CPU, ADL5519 Detector, USB hub, 5V power](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4%20inch%20PSoC%20LCD%20Main%20Page.jpg)
