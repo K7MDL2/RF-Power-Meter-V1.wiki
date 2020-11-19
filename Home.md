@@ -24,6 +24,12 @@ Here is a screen snapshot of the companion Remote RF Power Meter application
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Desktop%20App%20Snapshot.JPG)
 
+You can also run it without the title bar. Use File -> Exit to quit the program. The position is hardcoded so you can change it in the code.  To hide the title bar start the program from the command line with HIDE or hide as the 3rd argument.  Example (usually used in a shortcut) 
+
+"C:\Program Files (x86)\Python38-32\python.exe" "D:\Documents\GitHub\RF-Power-Meter-V1\pyRFPowerMeter.py" COM11 100 HIDE
+
+![Desktop App running without title bar](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Desktop%20App%20Snapshot%20-%20No%20Titlebar.JPG)
+
 Here is a 2.4" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.  This shows the main page but there are about 7 total pages, one is a graph of power and SWR, others are for configuration and calibration, and manual band selection.
 ![2.4: Nextion with PSoC CPU, ADL5519 Detector, USB hub, 5V power](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4%20inch%20PSoC%20LCD%20Main%20Page.jpg)
 ![2.4" Nextion screen PSoC version in box.](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4inch%20PSoC%20RF%20Meter.jpg)
