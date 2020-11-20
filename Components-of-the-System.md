@@ -1,19 +1,19 @@
 ###
 **Latest Builds:**
 
-The basic build uses this short list of components - power is from USB.  All off the shelf parts.   
+The basic build uses this short list of components - power is from USB or external 12V and 7805 regulator.  All off the shelf parts.   
 ## 
-1. Case - ~ $20 
+1. Case of your choice - ~ $20 
 ##
 2. ADL5519 dual 10Ghz log power detector - $55
 
-   Uses 5.5-12V but does work at 5.0 well enough it seems in a pinch.  Can also use single port modules like the AD8318.
+   Uses 5.5-12V but does work at 5.0 well enough it seems in a pinch.  Can also use single port modules like the AD8318 or the AD8307 or a diode detector.  With the latest 2 point power calibration method (PSoC only so far) it will adapt to any device calculating the slope and intercept.
 
    [SV1AFN.com](https://www.sv1afn.com/en/rf-power-detector-meter/)
 ##
 3. PSoC 5LP CPU CY8CKIT-059 dev module - $15
    
-   Has KitProg Programming board attached
+   Has KitProg Programming board attached.
 
    CY8CKIT-059 Dev Module at [Cypress Website](https://www.cypress.com/documentation/development-kitsboards/cy8ckit-059-psoc-5lp-prototyping-kit-onboard-programmer-and) or [DigiKey](https://www.digikey.com/product-detail/en/cypress-semiconductor-corp/CY8CKIT-059/428-3390-ND/5184557)
 
@@ -21,14 +21,14 @@ The basic build uses this short list of components - power is from USB.  All off
 
    Can also use an Arduino CPU (like a Nano) to be used with external ADS1115/ADS1100 ADCs.  - $5 
 ## 
-4. Directional Coupler for power level and frequency range of interest up to 10GHz. - dual preferred for SWR. - $50
+4. Directional Coupler for power level and frequency range of interest up to 10GHz. - dual preferred for SWR. - $50 used market
    
    Can use just 1 dual port coupler or 2 single port couplers. Usually found online used or surplus to be affordable.
 ##
 5. IDE   - Free
 
-   for PSoC - Cypress website: [PSoC Creator 4.3](https://www.cypress.com/products/psoc-creator-integrated-design-environment-ide)
-   or for Arduino - Arduino website
+   for PSoC - Cypress website: [PSoC Creator 4.3 or later](https://www.cypress.com/products/psoc-creator-integrated-design-environment-ide)
+   or for Arduino 1.18.2 or later - Arduino website
 ##
 6. USB cable and some interconnecting wire and plugs, power connector - $20 
 
@@ -44,7 +44,7 @@ The basic build uses this short list of components - power is from USB.  All off
 ##
 2. Optional Screen (Nextion touchscreen or small OLED) - $6 - $46
 
-   Online. I used the 2.4" and 3.5" Enhanced versions (K models)
+   Online.  used the 2.4" and 3.5" Enhanced versions (K models) and adapted the Nextion library to the PSoC5.  Have not added support for a Nextion in the Arduino version yet.
 
    [Nextion 3.5" L:CD Display](https://www.amazon.com/gp/product/B087RMD9ZD)
 ##
@@ -72,7 +72,7 @@ Arduino Nano version
 
 The Nano can be used. Best results will be achieved by using an external AD Converter module.
 
-PSoC version
+First PSoC version
 
 A PSoC 5LP CPU module can be connected to an Nextion touch screen or use a small 1" square OLED, or no display at all.  Can use the Remote Desktop app.
 
