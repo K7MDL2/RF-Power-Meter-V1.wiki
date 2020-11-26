@@ -1,3 +1,11 @@
+Desktop App with title bar hidden:
+
+![Desktop App with no title bar option](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20App%20Snapshot%20-%20No%20Titlebar.JPG)
+
+With Title bar (default) shows Meter ID and Com port used:
+
+![Desktop App](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20App%20Snapshot.JPG)
+
 Start from command line with or without a COMX port as argument
 * easiest with a shortcut adding the COMX port name on the command line.  
 * Set the window to open minimized
@@ -28,4 +36,3 @@ Can Configure within the script:
 * IP address and Port
 * Meter Name
 * WSJT-X instance name to monitor.
-
