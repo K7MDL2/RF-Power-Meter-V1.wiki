@@ -22,31 +22,31 @@ Here is the assembled M5Stack system minus the dual directional coupler:
 
 Here is a screen snapshot of the companion Remote RF Power Meter application
 
-![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Desktop%20App%20Snapshot.JPG)
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20App%20Snapshot.JPG)
 
 You can also run it without the title bar. Use File -> Exit to quit the program. The position is hardcoded so you can change it in the code.  To hide the title bar start the program from the command line with HIDE or hide as the 3rd argument.  Example (usually used in a shortcut) 
 
 "C:\Program Files (x86)\Python38-32\python.exe" "D:\Documents\GitHub\RF-Power-Meter-V1\pyRFPowerMeter.py" COM11 100 HIDE
 
-![Desktop App running without title bar](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Desktop%20App%20Snapshot%20-%20No%20Titlebar.JPG)
+![Desktop App running without title bar](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20App%20Snapshot%20-%20No%20Titlebar.JPG)
 
 The Desktop Application's Configuration Page:
 
-![Desktop App Configuration page](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
+![Desktop App Configuration page](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
 
 Here is a 2.4" Nextion touchscreen version driven by a PSoC5LP with 20bit internal ADC.  This shows the main page but there are about 7 total pages, one is a graph of power and SWR, others are for configuration and calibration, and manual band selection.
 ![2.4: Nextion with PSoC CPU, ADL5519 Detector, USB hub, 5V power](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4%20inch%20PSoC%20LCD%20Main%20Page.jpg)
-![2.4" Nextion screen PSoC version in box.](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/K7MDL%202.4inch%20PSoC%20RF%20Meter.jpg)
+![2.4" Nextion screen PSoC version in box.](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/K7MDL%202.4inch%20PSoC%20RF%20Meter.jpg)
 
 Here I built a new 1296MHz RF amp in Nov 2020 and used a PSoC5 KitProg board to create a very compact OLED version of the RF Wattmeter. 
 It has voltage dividers to measure the 14 and 28V inside, measured the ADL5519 dual power detector temperature.  I configured a DAC and buffer amp to create a 0-4VDC signal representing SWR between 1 and 5 to trip the amplifier in case of HISWR > 3.0.
-![1296MHz Amplifier with Compact OLED Wattmeter mounted.](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/1296MHz%20Amplifier%20Front%20Panel%20with%20OLED%20RF%20Wattmeter%20Mounted.jpg)
+![1296MHz Amplifier with Compact OLED Wattmeter mounted.](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/1296MHz%20Amplifier%20Front%20Panel%20with%20OLED%20RF%20Wattmeter%20Mounted.jpg)
 
 In November 2020 I added minor code to a 915Mhz LoRa radio link inserted between the Nextion screen and CPU.  Remote commands and monitoring remove the requirement for a local display screen enabling this to run on simple inexpensive Arduino boards for lower cost, simpler packaging and remote placement of the detector and CPU. Enabling wireless will be that more compelling for remote placements.  
 
 Here is a 3.5" Screen updated to match the 2.4" showing OTRSP Band Decoder messages (From N1MM+ or other logging program).
 
-![3.5" Nextion Display with OTRSP Band Decoder Status](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/3.5in%20RF%20Wattmeter%20with%20Band%20Decoder.jpg)
+![3.5" Nextion Display with OTRSP Band Decoder Status](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/3.5in%20RF%20Wattmeter%20with%20Band%20Decoder.jpg)
 
 The meter features 11 “Bands” or sets of calibration values.  Each set contains Band Name, Forward and Reflected Port Coupling Factor, slope and intercept numbers.  The coupling factor is a value in dB representing the coupler port’s coupling factor plus any added attenuators and minor cabling and detector related variances at a given frequency.
 
