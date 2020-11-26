@@ -3,6 +3,15 @@ Start from command line with or without a COMX port as argument
 * Set the window to open minimized
 * Can see status text scrolling in the text (terminal) window
 
+Optional command line arguments (in order)
+* COM port - 1rst argument - USB Serial com port in the form of COMX or COMXX
+* MeterID - 2nd argument is a number 100 through 119 to match your meter's assignment
+* Hide Title Bar - 3rd Argument is HIDE or hide as the 3rd argument
+These are positional arguments thus to specify Meter ID or HIDE you must also specify the prior args.
+
+Example command line for a desktop shortcut
+* "C:\Program Files (x86)\Python38-32\python.exe" "D:\Documents\GitHub\RF-Power-Meter-V1\Desktop App\pyRFPowerMeter.py" COM11 100 HIDE
+
 This version uses a threaded system to run the serial and network in independent threads. 
 * The On/Off GUI button turns the serial port handler and the network port handler on and off together.  
 * They could be separated out if desired.
@@ -14,9 +23,9 @@ Customizable Title Bar by editing text in script
 * Uses pySerial package
 * Uses py-wsjtx project Python library for WSJT-X UDP packet decoding
 
-Can Configure
-* Meter ID
+Can Configure within the script:
+* Meter ID (overidden by command line arg)
 * IP address and Port
 * Meter Name
-* WSJT-X insance name to monitor.
+* WSJT-X instance name to monitor.
 
