@@ -1,3 +1,7 @@
+A very full featured band decoder was added to the RF Wattmeter.  It is a natural fit since the wattmeter needs band information to load calibration table since all such measurements are frequency dependent.   Ways to automate this band change provide operator convenience.  Adding more ways to receive band information makes the product more useful and can solve equipment control problems in the process.
+
+The Arduino Teensy 4.1 version has 1x 6 bit input port and 3x 8-bit output ports.  The number of bits per port is arbitrary.  The choice of 6 bits on the input allow for normal BCD on 2-4 bits, and 1-of-8 band selection from a mechanical switch.  The output ports can also be configured to operate in transparent (typically 4-bit BCD) or 1-of-8 mode.  The other ports are for analog sources like voltage, current and temperature and RF power. A few more pins are assigned to PTT and CW outputs and Nextion serial connection.  There are 55 IO pins on a 4.1 board.  50 are assigned.  The PSoC5 version is about the same and as of 12/2020 is waiting to get updated to the same level for the Band decode feature set.
+
 A cool feature is the variety of translation modes for every port except as noted. Each port generally has 5 translation modes.
 
 ###  Transparent
