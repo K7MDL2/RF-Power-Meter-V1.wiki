@@ -1,4 +1,3 @@
-The Decoder Modes:
 A cool feature is the variety of translation modes for every port except as noted. Each port generally has 5 translation modes.
 
 1. Transparent
