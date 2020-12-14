@@ -1,6 +1,8 @@
 ###
 **Latest Builds:**
 
+December 2020 the PSoC5 code was successfully ported to the Arduino and tested on a Teensy 4.1 board.  It is very capable and fast with 8 serial and 3 USB Serial ports and ethernet hardware connection, onboard RTC and SD card support.  It is similar in size and IO pin count.  The AD is still only 10 bit and the PSoC5 has more flexible programmable hardware. The PSoC5 version is almost half the cost of a Teensy 4.1, about 2x of Nano except you actually get 2 PSoC5 boards in one $15 kit.  The break off programming board is also useful by itself, just with less IO pins count.  Most of this list is the same so you can choose either CPU to best fit your needs.   The Nextion and OLED displays and Desktop App work with either CPU family.
+
 The basic build uses this short list of components - power is from USB or external 12V and 7805 regulator.  All off the shelf parts.   
 ## 
 1. Case of your choice - ~ $20 
