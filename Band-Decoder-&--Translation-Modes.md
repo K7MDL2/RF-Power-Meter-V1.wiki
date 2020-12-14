@@ -52,4 +52,6 @@ A cool feature is the variety of translation modes for every port except as note
        no other sources active then N1MM has complete control. If this is what you need then do not operate the Desktop App buttons and
        consider not connecting the hardware input port. Can get the same effect if all 3 ports were set for OTRSP Direct.
 
+This is the Desktop App Configuration page with the new Band Decoder setting as of Dec 14 2020.
+
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
