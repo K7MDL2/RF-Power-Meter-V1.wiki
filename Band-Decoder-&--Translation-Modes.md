@@ -51,3 +51,5 @@ A cool feature is the variety of translation modes for every port except as note
        a radio control port connection, then the decoder band will change and the results should look the same as OTRSP Direct. If there are
        no other sources active then N1MM has complete control. If this is what you need then do not operate the Desktop App buttons and
        consider not connecting the hardware input port. Can get the same effect if all 3 ports were set for OTRSP Direct.
+
+
