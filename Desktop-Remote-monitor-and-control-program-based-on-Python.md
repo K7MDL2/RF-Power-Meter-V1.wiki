@@ -36,3 +36,7 @@ Can Configure within the script:
 * IP address and Port
 * Meter Name
 * WSJT-X instance name to monitor.
+
+It sports a Configuration Page to set up all available features allowing headless operation if desired.
+
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
