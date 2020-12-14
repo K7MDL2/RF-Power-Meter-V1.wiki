@@ -1,7 +1,9 @@
 A cool feature is the variety of translation modes for every port except as noted. Each port generally has 5 translation modes.
 
 1. Transparent
+
   a. For input port read input as presented.
+
   b. For output ports write the input value direct to the output if enabled on that port. 
   
 2. 1-of-8 decode
