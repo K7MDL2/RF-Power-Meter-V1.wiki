@@ -52,7 +52,17 @@ A cool feature is the variety of translation modes for every port except as note
        no other sources active then N1MM has complete control. If this is what you need then do not operate the Desktop App buttons and
        consider not connecting the hardware input port. Can get the same effect if all 3 ports were set for OTRSP Direct.
 
-This is the Desktop App Configuration page with the new Band Decoder settings at the bottom area as of Dec 14 2020.
+###  Output Port Follow PTT Mode
+    a. Any of the output ports with translation modes set to Transparent, 1-of-8, or Custom can now follow PTT. The 2 options are for Active High
+       and Active Low.  This feature is useful to route PTT signals to specific equipment such as a LNA, transverter or amplifier.
+    b. A logical enhancement would be to have configurable delays for each for sequencing. For example, Port A selects a transverter, Port B is 
+       transverter PTT, Port C is remote LNA switch.  Port A acts 1st, followed by Port C on PTT then Port B.  Classic sequencer scenario.
+     
+### OLED screen updated to show Band Name and Band Decoder input and output port status in HEX
+    a. Config is done via the Desktop App, later the Nextion screen also.
+       It is possible to run both the Nextion and the OLED screens, as well as the Desktop App.
+
+This is the Desktop App Configuration page with the new Band Decoder settings at the bottom area.
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
 
