@@ -55,3 +55,6 @@ A cool feature is the variety of translation modes for every port except as note
 This is the Desktop App Configuration page with the new Band Decoder settings at the bottom area as of Dec 14 2020.
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
+
+A 0.96" OLED SSD1306 display modified to display both RF power and Band Decoder status
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/OLED%20Power%20and%20Band%20Decoder%20Combo%20screen.jpg)
