@@ -1,4 +1,4 @@
-Below is the pinout chart for my Teensy 4.1 wattmeter + band decoder build.  My equipment to control looks like this:
+#### Below is the pinout chart for my Teensy 4.1 wattmeter + band decoder build.  My equipment to control looks like this:
 
 1. Using a 5 band transverter covering 144 through 1296Mhz.  Uses up to 5 lines input, default is BCD so only the first 3 or 4 really change.  My old stack of transverters were similar.  This 5-band Xvtr is located outdoors in large weatherproof boxes with the amps and antennas. 
 2. 2x 28MHz IF cables (split RX and TX at 1mW drive) and a control cable (band decoder - 4 wires + PTT + GND + spare) runs from the shack to the boxes.
@@ -8,7 +8,7 @@ Below is the pinout chart for my Teensy 4.1 wattmeter + band decoder build.  My 
 5. In line with each antenna cable leaving the boxes is a Bird Line section.  Normally I would use a bi-directional coupler for SWR calculation but I had several line sections and a Peak reading panel mounted Bird meter so using them this install.
 6. A 12VDC high side drive (so common ground) SP6T coax switch connects an antenna Bird line section output to the peak reading meter input.  
 
-The Band decoder needs to:
+#### The Band decoder needs to:
 1. Receive the Radio's Band Decoder 4 line BCD (5V) and PTT (9V) signals.
 2. Pass on the Radio's band decoder BCD output to the transverter (5V).
 3. Pass on the Radio PTT line to the transverter (5V).
@@ -21,12 +21,12 @@ The Band decoder needs to:
 10. Display the port status for PTT, Band-In pattern and Port A, B, and C output patterns on a OLED screen at the CPU.
 11. Not using OTRSP in this install as the radio and Decoder are handling all custom decode control patterns.
 
-The Wattmeter needs to:
+#### The Wattmeter needs to:
 1. Read the Bird peak reading meter output level as the Forward power level, calibrated for each band.
 2. Send the meter results to the Desktop app over extended USB.
 3. Communicate with a Nextion touchscreen via USB serial. The PC will bridge the serial data to a local Com port with USB Serial TTL converter on a local Nextion screen in the shack.  The wattmeter itself has a small OLED display for read only status. Also displays current band.  Ref and SWR fields were removed from the OLED display since they are not used.
 
-Build wiring:
+#### Build wiring:
 
 I assigned IO pins on the CPU to make wiring to connectors easier when possible. Each pin is mapped so you can mix them up any way you need, code does not care. I only needed 4 input lines for BCD (Radio is a Elecraft K3 so 5V via weak pullup resistors = 1, and <1.0VDC = 0.  1 PTT input (9V, TX=GND) from my radio.  The CPU is 3.3V so level translation is required.
 
@@ -42,5 +42,11 @@ PTT Output drives a single relay module. The relay outputs ground on TX and conn
 
 Not using Port C at this time.
 
+#### Here is the "motherboard".  All IO drivers and level translation are on PCB modules off-board. They eventually go to back panel connections.
+
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Teensy%204.1%20Band%20Decoder-Wattmeter%20CPU%20board%20connectorization.jpg)
+
+
+#### The pin assignments:
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Teensy%204.1%20Wattmeter%20and%20Band%20Decoder%20Combo%20Build%20PinOut%20Chart.jpg)
 
