@@ -1,6 +1,9 @@
 ### Headless Operation over UDP
 The first release of this code there is no local display.  It is controlled by UDP commands only.  You can see the status messages over either UDP or the USB Serial monitor port.  The RF Wattmeter Desktop app can be used today to see these messages and issue commands.  This is detailed on another WIKI page.
 
+![K7MDL Rotator Controller Side View](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Finished%20Rotor%20%20Controller%20Side.jpg)
+![K7MDL Rotator Controller Back Panel View](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Finished%20Rotor%20%20Controller%20Back.jpg)
+
 ### Main Features
 The initial rotator controller code supports stall detection, offset, start position, manual CW and CCW limits, stopband, fixed at 360 rotation today, north center (though the offset can shift that). Fast and Slow with commands to go to right or left limits or to a heading. 10 Presets (0-9). 
 
