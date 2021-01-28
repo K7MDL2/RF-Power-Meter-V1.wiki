@@ -17,6 +17,8 @@ The HD-73 rotor uses a 0-1ma meter movement and a 75ohm pot inside the rotor for
 
 Some other rotators use higher value pots, I have seen 500 used in a Yeasu rotor. These are usually connected as rheostats with 2 wires so will look like a variable resistor in series with the high impedance input and a pullup resistor using less current.
 
+Teensy 4.1 GPIO ports 28 is used for the AC relay and 29-32 are used for the 4 motor control replay inputs.  RX1 and TX1 (GPIO pins 0 and 1) wil be used for a Nextion display. External 5V is powering the CPU so a trace is cut to isolate the USB power from the external 5V power.   I use double sided tall header pins on the CPU to permit plugging the CPU into sockets on the proto board and plug wires onto the CPU itself direct.
+
 ### HD-73 Operation Notes
 The HD-73 is a 20VAC 3 wire motor using a 155uF non-polarized run capacitor to add a lead or lag to one of the 2 motor windings.   The relays apply the 20VAC to one the 2 motor leads with a common return line connected to ground as is the return of the 20VAC transformer winding.  The opposite motor winding has power flowing though the run cap causing the motor to turn some direction.  For slow speed the transformer power is passed though a series diode with a filter cap across it slowing it down with reduced voltage.  The relays again flip the power to the chosen motor winding to change direction.
 
