@@ -2,20 +2,33 @@ January 20201 I created a rotator controller on the Teensy 4.1.  In the interest
 
 The desktop app can be used to send commands today by:
 1. Edit the meter IP address and port number to match that of the controller. From the Python script you can see I commented out the .188 address and related port numbers and added a new address for .189 and new port numbers.  Eventually there will be connections for both addresses as I add rotor support into the app.
-# addressing information of target
-IPADDR_OF_METER = '192.168.2.189'   # for Rotator controller testing
-PORTNUM_OF_METER_LISTEN = 7947
-PORTNUM_OF_METER_SENDTO = 7946
-#IPADDR_OF_METER = '192.168.2.188'    # For normal RF wattmeter/Band Decoder
-#PORTNUM_OF_METER_LISTEN = 7942
-#PORTNUM_OF_METER_SENDTO = 7943
+
+From the Python app:
+
+    #addressing information of target
+
+    IPADDR_OF_METER = '192.168.2.189'   # for Rotator controller testing
+ 
+    PORTNUM_OF_METER_LISTEN = 7947
+
+    PORTNUM_OF_METER_SENDTO = 7946
+
+    #IPADDR_OF_METER = '192.168.2.188'    # For normal RF wattmeter/Band Decoder
+
+    #PORTNUM_OF_METER_LISTEN = 7942
+
+    #PORTNUM_OF_METER_SENDTO = 7943
 
 2. Simply editing the 2nd parameter for any of the GUI button command functions.   Here I have copied commands for 3 buttons, HF, 50 and 144.  These buttons send a command number to change to a new band on the meter.  These band change commands require no 2nd argument so the 2nd arg is normally blank or "" as seen in band_144 example below.  I reused many of the button codes in the controller to speed up testing.  The Band_144 has 242 assigned and no argument.  242 is a stop command in the rotator controller so no arg is required either.
 
-    def band_144(self):
+     def band_144(self):
+
         rx = Send_Mtr_Cmds()
+
         print("Jump to 144MHz Band ")
+
         # Write command to jump to band 1
+
         rx.send_meter_cmd("242","", True)
 
 To turn the rotor right or left to a heading the 2nd arg is used. Replace "" with "xxx" where xxx is your desired heading.  IF the heading is beyond a limit the rotor will stop at the limit.  Band_50 will move the rotor right (CW) to a heading of 160 or until a limit is reached, a stall is detected or a stop command.  If the position is already at the destination heading it wont move.
@@ -35,12 +48,12 @@ To turn the rotor right or left to a heading the 2nd arg is used. Replace "" wit
 The actual command message format is simple.  You can write your own GUI control program easy enough.
 Here is an example:
   
-   100,120,241,160\r\n
+    100,120,241,160\r\n
   
-   100 is the meter ID.  Needs to match the target's configured MeterID.  This allows for multiple meter or controllers, mostly from the point o view of the Desktop app to permit monitoring multiple meters.
-   120 is the message type for a command.  
-   241 is the actual command number.
-   160 is the heading target. Most commands do not use this 2nd argument so is normally blank.
+    100 is the meter ID.  Needs to match the target's configured MeterID.  This allows for multiple meter or controllers, mostly from the point o view of the Desktop app to permit monitoring multiple meters.
+    120 is the message type for a command.  
+    241 is the actual command number.
+    160 is the heading target. Most commands do not use this 2nd argument so is normally blank.
 
 In the Arduino Serial Monitor you can just type in 100,120,242 and hit enter to send a rotor stop command. The last arg is blank for a stop command so can be left off.  The Monitor window should be set to send CR\LF at the end of each line.
 
