@@ -1,17 +1,20 @@
 ### Headless Operation over UDP
-The first release of this code there is no local display.  It is controlled by UDP commands only.  You can see the status messages over either UDP or the USB Serial monitor port.  The RF Wattmeter Desktop app can be used today to see these messages and issue commands.  This is detailed on another WIKI page.
+The first release of this code there is no local display.  It is controlled by UDP commands only.  You can see the status messages over either UDP or the USB Serial monitor port.  The RF Wattmeter Desktop app can be used today to see these messages and issue commands.  This is detailed on another WIKI page.  One could easily choose to add local buttons or add a display which is planned for later.  I have added optional rotor control as a 3rd line on the Desktop App UI.
 
 ![K7MDL Rotator Controller Side View](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Finished%20Rotor%20%20Controller%20Side.jpg)
 ![K7MDL Rotator Controller Back Panel View](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Finished%20Rotor%20%20Controller%20Back.jpg)
 
+The Desktop app now extended with optional Rotator Control line at bottom.  The number buttons are Presets.
+![Desktop App with Rotator Control Enabled](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/K7MDL%20Desktop%20App%20with%20UDP%20Rotator%20Control%20Enabled.jpg)
+
 ### Main Features
 The initial rotator controller code supports stall detection, offset, start position, manual CW and CCW limits, stopband, fixed at 360 rotation today, north center (though the offset can shift that). Fast and Slow with commands to go to right or left limits or to a heading. 10 Presets (0-9). 
 
-##3 Operation
+### Operation
 The controller will automatically turn in the correct direction and will not pass through the dead zone defined by rotor limits. A Slowdown value (default about 10 degrees) causes the controller to switch to slow speed when nearing a preset or manual limit. In the case of my HD-73 20VAC 3-wire rotor, that means inserting a 3A diode with electrolytic cap in parallel to reduce the voltage slowing it way down.
 
 ### Hardware 
-5 relays are used today.  For rotors without slow speed, 3 relays would be used. I happened to use a 4-channel module for the rotor motor voltage switching and a single channel module for the 120VAC line input to the motor power transformer. The transformer is only energized when the motor is active to minimize standby power consumption, heat and vibration.  In the original HD-73 controller the transformer also supplied power for a meter backlight bulb and meter position power via a zener diode regulator.  I am using station 12V for the controller DC power.  The HD-73 controller transformer meter circuit secondary is 65VAC unloaded and has very low current capability so station 12V is used to drive the relays and CPU.
+5 relays are used today.  For rotors without slow speed, 3 relays would be used. I happened to use a 4-channel module for the rotor motor voltage switching and a single channel module for the 120VAC line input to the motor power transformer. The transformer is only energized when the motor is active to minimize standby power consumption, heat and vibration.  In the original HD-73 controller the transformer also supplied power for a meter backlight bulb and meter position power via a zener diode regulator.  I am using station 12V for the controller DC power.  The HD-73 controller transformer meter circuit secondary is 65VAC unloaded and has very low current capability so station 12V is used to drive the relays and CPU.  In place of relays a simple PWM driver board could be used for DC motors.
 
 The HD-73 rotor uses a 0-1ma meter movement and a 75ohm pot inside the rotor for position indication.  In my controller I use Arduino 3.3V power supplied through 2 33ohm SMD resistors.  One is between the pot and ground, the other between the pot and +3.3V.  This provides about 1.76VDC of range or about 55% of the 1024 ADC counts and keeps away from the ADC range limits where the most non-linearities will be. 75ohms is small enough that placing a direct 3.3V across it would result in a lot of current draw and heating of the pot.  Adding 66 ohms sets the max current at 24ma.  ( 24ma = 3.3/(33+75+33) ).  The pot wiper is connected to a high impedance GPIO pin so no significant current draw there.  Ideally there would be some input protection added for lightning or static voltage surges exceeding 3.3V.
 
