@@ -59,3 +59,22 @@ In the Arduino Serial Monitor you can just type in 100,120,242 and hit enter to 
 
 Look in the Arduino code for the actual codes used.  They are all in the get_commands() function with comments labeling their function
 
+
+### Command List
+     139) {val}   // Reset to default settings on next reboot.  val = 'R'
+     230) {}      // Move Az rotor CCW up to manual limit.
+     231) {}      // Move Az rotor CW up to manual limit 
+     239) {val)   // Set the Az rotor Offset. val = degrees antenna is pointed different than the hard stop heading.
+     240) {}      // Move Az rotor CCW.  Will stop at first limit encountered
+     241) {}      // Move Az rotor CW.  Will stop at first limit encountered
+     242) {}      // STOP Az rotor
+     244) {val}   // Calibrate Az rotor analog voltage full CCW.  val = Manually Set Rotor Full CCW counts
+     245) {val}   // Calibrate Az rotor analog voltage full CW.  val = Manually Set Rotor Full CW ADC Counts
+     246) {val}   // Set Az rotor Manual Limit CW = val
+     247) {val}   // Set Az rotor Manual Limit CCW = val
+     248) {val}   // Set Az rotor_StartPos = val
+     249) {val}   // Set the Az rotor stall detection distance it must travel within the timeout period = val
+     250) {val}   // Set the Az rotor stall detection timeout period (in seconds) = val 
+     251) {val}   // Set the Az rotor Stopband. allows a small window for deciding when to stop rotation.  val = number in degrees
+     252) {}      // Report Az rotor Position
+     254) {val}   // Move Az rotor to Preset heading. val = 0-9
