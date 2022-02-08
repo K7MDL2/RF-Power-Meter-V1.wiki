@@ -66,7 +66,7 @@ The basic build uses this short list of components - power is from USB or extern
 
 ##
 
-M5 Stack version
+M5Stack version
 
 An Arduino complete module with graphics display and buttons and battery.  A frame for panel mounting available from M5Sack.com.  Best results will be achieved by using an external AD Converter module.
 
