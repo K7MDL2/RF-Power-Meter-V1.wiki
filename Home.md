@@ -1,5 +1,6 @@
 # RF-Power-Meter (aka RF Wattmeter)
-Arduino or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.
+Arduino (Teensy 4.x, M5Stack) or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.  The teensy 4 version added highly flexible band decoder features.   I use this one remotely located outdoors with a multiband transverter, hi power amps, antennas snd RF coupler switches.
+
 Release V2.3 issued Nov 2020.
 
 Build your own RF milli-wattmeter for HF though microwave frequencies with low cost off the shelf modules and some glue wiring and a box.
@@ -8,6 +9,8 @@ See Wiki page for System Components listing with source links and approximate co
 Version 1.0 RF Power Meter code runs on a M5Stack (http://M5Stack.com) Arduino CPU module. 
 
 V1.02 added support for running headless on the Arduino Nano, added external ADS1100 16bit ADC for M5stack. Ported to Cypress Semiconductors PSoC5LP CY8CKIT-059 dev module (~$10 each) with a high quality internal 20bit AD converter for lower noise and higher accuracy in similar form factor as the Nano. An external I2C connected ADS1100 or ADS1115 module can be used with any platform, for the Arduinos it will improve performance compared the lower resolution and usually noisy Arduino internal AD converters. Added a Python Desktop app for remote config and monitoring.  Added OLED and Nextion screens support to the PSoC5 version.
+
+The latest version is Teensy 4.1 based Arduino with USB or ethernet remote operation.  The Desktop UI app can also control my Arduino headless rotator controller (USB or ethernet also).
 
 Optionally leverages WSJT-X status message UDP broadcasts to read the radio dial frequency and automatically command the meter to load the appropriate calibration values (10 bands supported). Using the awesome Python library to decode WSJT-X packets and is found at  https://github.com/bmo/py-wsjtx.
 
