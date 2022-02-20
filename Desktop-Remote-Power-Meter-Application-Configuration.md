@@ -44,7 +44,7 @@ JTAlert talks to WSJT-X directly on another port, usually 2237.
 
 5. Start the program with the command line (On Windows)  
     python.exe pyRFPowermeter.py COMMXX   
-* XX is replaced by your windows Com port number.  If you do not know what it is you can open WOndows Device Manager and look under Ports and see what is there. 
+* XX is replaced by your Windows Com port number.  If you do not know what it is, you can open Windows Device Manager and look under Ports and see what is there. 
 * If you are still not sure looking at the list, simply unplug and plug back in the USB cable to the Arduino and see which one comes and goes.
 
 6. Consider creating a desktop shortcut and append the com port name to the target file name.  This removes the prompt to enter a serial port and you can then start it up with the text window minimized.  When you have it working OK, set the Minimize window on startup option in the shortcut properties dialog.
