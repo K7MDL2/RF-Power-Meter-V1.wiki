@@ -1,5 +1,6 @@
-# RF-Power-Meter (aka RF Wattmeter)
-Arduino (Teensy 4.x, M5Stack) or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.  The teensy 4 version added highly flexible band decoder features.   I use this one remotely located outdoors with a multiband transverter, hi power amps, antennas snd RF coupler switches.
+# RF-Power-Meter (aka RF Wattmeter) with Band Decoder
+
+Arduino (Teensy 4.x, M5Stack) or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.  The Teensy 4 version added highly flexible band decoder features.  I use this one remotely located outdoors with a multiband transverter, hi power amps, antennas and RF coupler switches.
 
 Release V2.3 issued Nov 2020.
 
