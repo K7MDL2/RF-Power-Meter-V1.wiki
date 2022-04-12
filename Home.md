@@ -4,6 +4,7 @@ Arduino (Teensy 4.x, M5Stack) or PSoC5LP based RF wattmeter with optional Python
 
 April 11, 2022
 A PCB was created to be RFI resistant and easy to build.  Tested successfully without a case and 500W at 144MHz 20 feet away.  A new folder contains the PCB files and a complete copy of the dependent files, many of them for the optional Nextion display.  Several pin assignments were changed for the PCB and configuration also for changes in input and output state inversions with the opto-couplers now used.
+Files for this updated version at https://github.com/K7MDL2/RF-Power-Meter-V1/tree/master/RF_Wattmeter_Teensy41_PCB_V1
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/PCB%20V.01%20built%204-11-2022.jpg)
 
 
