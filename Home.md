@@ -24,7 +24,8 @@ The files are produced by [ExpressPCB](https://www.expresspcb.com/)schematic edi
 
 Here is the V1 board on the test bench
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/PCB%20V.01%20built%204-11-2022.jpg)
-
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/20220413_195106.jpg)
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/20220413_195141.jpg)
 
 ## Nov 2020
 
