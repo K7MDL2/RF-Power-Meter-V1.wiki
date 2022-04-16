@@ -20,7 +20,7 @@ I had 8 boards made, one is built and in service now, the 7 others are available
 5. The D-Sub connecters are not spaced far enough apart to fit the bulkier connector shells I had here. They are spaced a bit more apart on the newer PCB files.  I also allowed for standard axial leaded diodes as they can support larger currents and everything has some laying around.  Many other improvements were made, mostly fine tuning parts placement and footprints and improving routing. 
 6. I added low current and filtered switched 12V to pin 15 of each of the 2 stacked D-Sub 15 output port connectors (Port A and Port B). The onboard fuse I used is 1.5amp pico-fuse and the diodes you use should be large enough to match the fuse rating. The traces are plenty big.
 
-The files are produced by ExpressPCB schematic editor and PCB layout tool and ordered online via their PCB tool. These are about 6" x 6" and 8 boards averaged about $38USD each. I had them quick in about 5 days.  
+The files are produced by [ExpressPCB](https://www.expresspcb.com/)schematic editor and PCB layout tool and ordered online via their PCB tool. These are about 6" x 6" and 8 boards averaged about $38USD each. I had them quick in about 5 days.  Most parts are available from DigiKey. The opto-couplers are MOCD223M dual 8 pin SMD.  I will post a BOM to the WIKI page later.
 
 Here is the V1 board on the test bench
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/PCB%20V.01%20built%204-11-2022.jpg)
