@@ -2,10 +2,27 @@
 
 Arduino (Teensy 4.x, M5Stack) or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.  The Teensy 4 version added highly flexible band decoder features.  I use this one remotely located outdoors with a multiband transverter, hi power amps, antennas and RF coupler switches.
 
-## April 11, 2022
+## April 15, 2022
 
-A PCB was created to be RFI resistant and easy to build.  Tested successfully without a case and 500W at 144MHz 20 feet away.  A new folder contains the PCB files and a complete copy of the dependent files, many of them for the optional Nextion display.  Several pin assignments were changed for the PCB and configuration also for changes in input and output state inversions with the opto-couplers now used.
-Files for this updated version at https://github.com/K7MDL2/RF-Power-Meter-V1/tree/master/RF_Wattmeter_Teensy41_PCB_V1
+A PCB was created to be RFI resistant and easy to build.  Tested successfully without a case and 500W at 144MHz 20 feet away.  Retested in a metal case with OLED display.
+
+A new [PCB version folder](https://github.com/K7MDL2/RF-Power-Meter-V1/tree/master/RF_Wattmeter_Teensy41_PCB_V1) contains the PCB files and a complete copy of the dependent files, many of them for the optional Nextion display. Several pin assignments were changed for the PCB and configuration also for changes in input and output state inversions with the opto-couplers now used.
+
+I have only built the first version PCB and so have not tested the later PCB files. A new version of code was spun off to suit the hardware changes on the PCB for the old prototype board which used ULN2803 drivers.  This PCB uses lots of dual optocouplers.  The WIKI pages are still 99% applicable to the new PCB.   
+
+One significant feature change: I used an external SwitchDocs Labs watchdog card since I operate remote often and had RFI issues locking up the CPU at times on the proto board.  There is a WD library for an internal Teensy WD timer I have incorporated, it seems to work well so I am now using it. A #define chooses which one you want to use. If you do not want a WD timer, then choose the external WD, since there is no hardware, nothing will happen.
+
+I had 8 boards made, one is built and in service now, the 7 others are available for interested builders.  There are only a few board errors easily fixed. 
+1. 3 intersecting traces shorted near J13.  Cut the short vertical 3.3V trace to Pin 1 of J13 in 3 places to isolate the 2 horizontal J13 voltage input lines. The 3.3V is not used for anything so can be left cut.
+2. 1 missing 3.3V trace for the ADC module.  Run a wire to a via hole.
+3. The wrong size 2x3 pin header (1mm pitch vs 2mm pitch) for the optional onboard ethernet/USB2 combo jack. I used a stock Teensy ethernet ribbon cable and cut off one connector, then soldered the wires into the holes. It is a bit delicate since the holes are only 1mm apart and ribbon cable insulation melts easily, just be quick.  I routed traces for the USB and enet on the revised boards.
+4. A few parts may not fit perfectly depending on what you have in your junk box or is in stock. 
+5. The D-Sub connecters are not spaced far enough apart to fit the bulkier connector shells I had here. They are spaced a bit more apart on the newer PCB files.  I also allowed for standard axial leaded diodes as they can support larger currents and everything has some laying around.  Many other improvements were made, mostly fine tuning parts placement and footprints and improving routing. 
+6. I added low current and filtered switched 12V to pin 15 of each of the 2 stacked D-Sub 15 output port connectors (Port A and Port B). The onboard fuse I used is 1.5amp pico-fuse and the diodes you use should be large enough to match the fuse rating. The traces are plenty big.
+
+The files are produced by ExpressPCB schematic editor and PCB layout tool and ordered online via their PCB tool. These are about 6" x 6" and 8 boards averaged about $38USD each. I had them quick in about 5 days.  
+
+Here is the V1 board on the test bench
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/PCB%20V.01%20built%204-11-2022.jpg)
 
 
