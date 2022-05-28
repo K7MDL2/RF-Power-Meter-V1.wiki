@@ -10,6 +10,8 @@ A new [PCB version folder](https://github.com/K7MDL2/RF-Power-Meter-V1/tree/mast
 
 I have only built the first version PCB and so have not tested the later PCB files. A new version of code was spun off to suit the hardware changes on the PCB for the old prototype board which used ULN2803 drivers.  This PCB uses lots of dual optocouplers.  The WIKI pages are still 99% applicable to the new PCB.   
 
+A BOM (parts list) is at this page: https://github.com/K7MDL2/RF-Power-Meter-V1/wiki/PCB-V1.0-BOM.
+
 One significant feature change: I used an external SwitchDocs Labs watchdog card since I operate remote often and had RFI issues locking up the CPU at times on the proto board.  There is a WD library for an internal Teensy WD timer I have incorporated, it seems to work well so I am now using it. A #define chooses which one you want to use. If you do not want a WD timer, then choose the external WD, since there is no hardware, nothing will happen.
 
 I had 8 boards made, one is built and in service now, the 7 others are available for interested builders.  There are only a few board errors easily fixed. 
