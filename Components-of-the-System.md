@@ -1,7 +1,7 @@
 ###
 **Latest Builds:**
 
-March 2022 - A V1.0 PCB was designed and built.   V1.1 is posted on this site and has a few trace corrections and component footprint improvements. I have not produced the V1.1 boards yet since the V1 boards work fine. I have several extra V1.0 boards, contact me if you would like one. They cost me about $38 each.  The BOM for the PCB is on this WIKI at https://github.com/K7MDL2/RF-Power-Meter-V1/wiki/PCB-V1.0-BOM
+March 2022 - A V1.0 PCB was designed and built.   V1.1 is posted on this site and has a few trace corrections and component footprint improvements. I have not produced the V1.1 boards yet since the V1.0 boards work fine. I have several extra V1.0 boards, contact me if you would like one. They cost me about $40 each.  The BOM for the PCB is on this WIKI at https://github.com/K7MDL2/RF-Power-Meter-V1/wiki/PCB-V1.0-BOM
 
 
 December 2020 the PSoC5 code was successfully ported to the Arduino and tested on a Teensy 4.1 board.  It is very capable and fast with 8 serial and 3 USB Serial ports and ethernet hardware connection, onboard RTC and SD card support.  It is similar in size and IO pin count.  The AD is still only 10 bit and the PSoC5 has more flexible programmable hardware. The PSoC5 version is almost half the cost of a Teensy 4.1, about 2x of Nano except you actually get 2 PSoC5 boards in one $15 kit.  The break off programming board is also useful by itself, just with less IO pins count.  Most of this list is the same so you can choose either CPU to best fit your needs.   The Nextion and OLED displays and Desktop App work with either CPU family.
@@ -16,9 +16,9 @@ The basic build uses this short list of components - power is from USB or extern
 
    [SV1AFN.com](https://www.sv1afn.com/en/rf-power-detector-meter/)
 ##
-3. PSoC 5LP CPU CY8CKIT-059 dev module - $15
+3. PSoC 5LP CPU CY8CKIT-059 dev module - $15  OR Teensy 4.1 CPU module ($30-$40)
    
-   Has KitProg Programming board attached.
+   PSoC5LP module Has KitProg Programming board attached.
 
    CY8CKIT-059 Dev Module at [Cypress Website](https://www.cypress.com/documentation/development-kitsboards/cy8ckit-059-psoc-5lp-prototyping-kit-onboard-programmer-and) or [DigiKey](https://www.digikey.com/product-detail/en/cypress-semiconductor-corp/CY8CKIT-059/428-3390-ND/5184557)
 
@@ -33,7 +33,8 @@ The basic build uses this short list of components - power is from USB or extern
 5. IDE   - Free
 
    for PSoC - Cypress website: [PSoC Creator 4.3 or later](https://www.cypress.com/products/psoc-creator-integrated-design-environment-ide)
-   or for Arduino 1.18.2 or later - Arduino website
+   or for Arduino 1.18.19 or later with matching TeensDuino version- Arduino and PJRC websites.  See change notes and forum posts for latest tested Arduino IDE versions.   I also use Visual Studio Code with Visual Teensy but it is optional.
+
 ##
 6. USB cable and some interconnecting wire and plugs, power connector - $20 
 
