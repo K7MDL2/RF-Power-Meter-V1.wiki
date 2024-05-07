@@ -1,5 +1,7 @@
 #### Below is the pinout chart for my Teensy 4.1 wattmeter + band decoder build.  My equipment to control looks like this:
 
+NOTE:  This was written before a PCB was designed in March 2021.  The info is still generally useful.   See more recent articles for the PCB build notes.
+
 1. Using a 5 band transverter covering 144 through 1296Mhz.  Uses up to 5 lines input, default is BCD so only the first 3 or 4 really change.  My old stack of transverters were similar.  This 5-band Xvtr is located outdoors in large weatherproof boxes with the amps and antennas. 
 2. 2x 28MHz IF cables (split RX and TX at 1mW drive) and a control cable (band decoder - 4 wires + PTT + GND + spare) runs from the shack to the boxes.
 3. Amplifiers for bands 144 to 1296 are located outdoors near the transverter and connect to each transverter output.
