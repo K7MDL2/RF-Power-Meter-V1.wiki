@@ -1,9 +1,10 @@
 Future stuff I have in mind.
 1. Wi-Fi version of serial data logging and control
 2. Play PC system alarm sound on high SWR value
-3. Add screens for Band Decoder Config
+3. Add screens for Band Decoder Config to the touchscreen
 4. Convert sliders to pop up input screens on the Nextion
 5. Port back the PSoC5 code in full to Arduino Teensy 4.1.  Some hardware related features will be lost or have to be replaced with external hardware.
+6 Add support for preconfigured all main HF and VHF bands.  Allow disabling unused bands.
 
 Completed:
 1. 915Mhz LORA wireless to optionally replace the USB serial data link - A version of this is complete Nov 2020.  The Lora Transceivers are inserted between the Nextion and the CPU.  The CPU side does some flow control. #Defines enable the feature and slow down screen refreshes to avoid overloading the wireless link.
