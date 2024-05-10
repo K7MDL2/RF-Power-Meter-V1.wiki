@@ -41,6 +41,9 @@ It sports a Configuration Page to set up all available features allowing headles
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
 
+
+***
+
 May 2024:
   
 Added support in the firmware and Desktop App for 20 bands, with all HF bands and VHF through 10GHz predefined. Before any serial or wired band input can use them, it is necessary to configure what input pattern maps to what band. THis can be done in 2 ways:
