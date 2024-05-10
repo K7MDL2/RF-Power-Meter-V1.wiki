@@ -40,3 +40,19 @@ Can Configure within the script:
 It sports a Configuration Page to set up all available features allowing headless operation if desired.
 
 ![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Desktop%20Configuration%20Page%20Screen%20Shot.JPG)
+
+May 2024:
+  
+Added support in the firmware and Desktop App for 20 bands, with all HF bands and VHF through 10GHz predefined. Before any serial or wired band input can use them, it is necessary to configure what input pattern maps to what band. THis can be done in 2 ways:
+
+a. Edit values in the source code band data structure, or,
+
+b. Use the new Edit Meter Table page.  This page has a pick list that will call up the record for a chosen band and let you set the IO patterns for input and output. The global config fields for temp, voltage, and current are available on this page still, they are not band specific. 
+
+![](https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/Pictures/Edit%20Meter%20Table%20Screen%20Shot.JPG)
+
+The Edit Meter Config page was changed to remove global config field for temp, voltage, and current.  It is focused on a single band.
+
+![New May 2024  Edit Meter Config Screen Shot](https://github.com/K7MDL2/RF-Power-Meter-V1/assets/64443004/0935db47-c6ee-4c1f-838d-c0074b9a23cf)
+
+
