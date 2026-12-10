@@ -2,6 +2,10 @@
 
 Arduino (Teensy 4.x, M5Stack) or PSoC5LP based RF wattmeter with optional Python based remote monitoring and control desktop app. OLED screen and/or Nextion Touchscreen is optional.  The Teensy 4 version added highly flexible band decoder features.  I use this one remotely located outdoors with a multiband transverter, hi power amps, antennas and RF coupler switches.
 
+In mid 2026 I returned this project as one of my early experiments to optimize it with the help of AI tools.  In November and December 2026 having more AI assisted dev experience I added significant features for interoperability and further performance improvements.  These are found in this document:
+https://github.com/K7MDL2/RF-Power-Meter-V1/blob/master/CHANGELOG.md
+
+
 ## May 8, 2024
 
 I am running the Python based Desktop app on Linux Mint with no changes. There is a slight difference in the font size squeezing some text areas a small amount but completely usable as is.   I have also created an example desktop file with IP address and port changes to allow another instance to run for a 2nd board.  You must make the matching changes in the Teensy firmware of that 2nd board.
